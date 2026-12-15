@@ -1,6 +1,6 @@
 name: apiverve_texttoemoji
 description: "Text to Emoji converts plain text strings into matching emoji representations. Send any word or phrase and receive the corresponding emoji characters."
-version: 1.2.7
+version: 1.2.8
 homepage: https://apiverve.com/marketplace/texttoemoji?utm_source=dart&utm_medium=referral&utm_content=homepage
 repository: https://github.com/apiverve/texttoemoji-api/tree/main/dart
 
